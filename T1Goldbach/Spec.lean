@@ -29,8 +29,8 @@ def IsChenDecomp (n : ℕ) : Prop :=
 def IsTernaryGoldbachDecomp (n : ℕ) : Prop :=
   ∃ p q r : ℕ, Nat.Prime p ∧ Nat.Prime q ∧ Nat.Prime r ∧ p + q + r = n
 
-/-- Number of ordered prime pairs `(p, n - p)` summing to `n`. -/
 open Classical in
+/-- Number of ordered prime pairs `(p, n - p)` summing to `n`. -/
 noncomputable def goldbachCount (n : ℕ) : ℕ :=
   ((Finset.range (n + 1)).filter (fun p => Nat.Prime p ∧ Nat.Prime (n - p))).card
 
