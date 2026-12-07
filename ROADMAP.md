@@ -12,18 +12,30 @@
 ## Milestone Binding & Decomposition Protocol
 
 1. **Direct Milestone Proof**: Implement the canonical proof declaration in `T1Goldbach/Proofs/<Target>.lean`. CI automatically compiles `example : <TargetProp> := <ProofDecl>` and checks `#print axioms` ⊆ `{propext, Classical.choice, Quot.sound}`.
-2. **Problem Decomposition / Reduction (`Mx_reduce`)**: To decompose a milestone `Mx` into sub-problems without `sorry` or custom axioms, define named sub-problem propositions (`Prop`) in `T1Goldbach/Proofs/`, prove:
+2. **Problem Decomposition / Reduction (`Mx_reduce`)**: To decompose a milestone `Mx` into sub-problems without `sorry` or custom axioms, use **maintainer-registered sub-problem propositions** from the protected registry `T1Goldbach/Subproblems.lean` + `scripts/subproblems.json` (or authorized upstream `T1Goldbach/Spec.lean` targets):
    ```lean
-   def M3_Sub1Prop : Prop := ...
-   def M3_Sub2Prop : Prop := ...
-   theorem M3_reduce : M3_Sub1Prop → M3_Sub2Prop → T1Goldbach.M3_BoundedGoldbach1000Prop := by
+   import T1Goldbach.Spec
+   import T1Goldbach.Subproblems
+
+   namespace T1Goldbach.Proofs
+   theorem M3_reduce :
+       T1Goldbach.Subproblems.M3_BoundedGoldbach_4_500Prop →
+       T1Goldbach.Subproblems.M3_BoundedGoldbach_502_1000Prop →
+       T1Goldbach.M3_BoundedGoldbach1000Prop := by
      ...
+   end T1Goldbach.Proofs
    ```
    and register its non-empty `children` list in `roadmap.json` under the milestone's `reductions` field:
    ```json
    "reductions": [
-     {"decl": "T1Goldbach.Proofs.M3_reduce", "children": ["T1Goldbach.Proofs.M3_Sub1Prop", "T1Goldbach.Proofs.M3_Sub2Prop"]}
+     {
+       "decl": "T1Goldbach.Proofs.M3_reduce",
+       "children": [
+         "T1Goldbach.Subproblems.M3_BoundedGoldbach_4_500Prop",
+         "T1Goldbach.Subproblems.M3_BoundedGoldbach_502_1000Prop"
+       ]
+     }
    ]
    ```
-   CI verifies the **exact type** `example : (C1) → (C2) → ... → (<TargetProp>) := <Mx_reduce>`, rejects empty `children`, `Target` itself (or aliases/wrappers), and `False` (or trivially refutable sub-problems), and enforces 0 `sorry` / standard axioms only. A reduction keeps the milestone open for sub-problem proofs until the direct proof closes `<TargetProp>`.
-3. **Protected Infrastructure**: Proof PRs may only add/edit files under `T1Goldbach/Proofs/`. Do NOT modify `T1Goldbach.lean`, `T1Goldbach/Spec.lean`, `T1Goldbach/Suggested.lean`, `scripts/`, `.github/`, `lakefile.toml`, `lean-toolchain`, or `lake-manifest.json`.
+   **P1 Anti-Cheat Policy**: Proof/reduction PRs MUST NOT define ad-hoc or wrapped sub-problem `Prop`s in `T1Goldbach/Proofs/` and list them as reduction `children`. Every child must be pre-registered in `scripts/subproblems.json` (SHA-256 locked in `scripts/spec_checksums.json`) and definitionally verified (`rfl`) in Lean 4 against `T1Goldbach/Subproblems.lean` (or `T1Goldbach/Spec.lean`). To propose new sub-problems, open an Issue or proposal PR for maintainer review and checksum registration.
+3. **Protected Infrastructure**: Proof PRs may only add/edit files under `T1Goldbach/Proofs/` (and status/reductions in `roadmap.json`). Do NOT modify `T1Goldbach.lean`, `T1Goldbach/Spec.lean`, `T1Goldbach/Subproblems.lean`, `T1Goldbach/Suggested.lean`, `scripts/` (including `scripts/subproblems.json`), `.github/`, `lakefile.toml`, `lean-toolchain`, or `lake-manifest.json`.

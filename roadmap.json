@@ -5,6 +5,7 @@
   "lean_toolchain": "leanprover/lean4:v4.34.1",
   "spec_files": [
     "T1Goldbach/Spec.lean",
+    "T1Goldbach/Subproblems.lean",
     "T1Goldbach/Suggested.lean"
   ],
   "milestones": [

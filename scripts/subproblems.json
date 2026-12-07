@@ -1,0 +1,74 @@
+{
+  "repo": "Deepmodeling-math/t1-goldbach",
+  "root_module": "T1Goldbach",
+  "schema_version": 1,
+  "subproblems": [
+    {
+      "approved_by": "Osgood001",
+      "decl": "T1Goldbach.Subproblems.M1_CountPosImpliesDecompProp",
+      "id": "M1.1",
+      "milestone": "M1",
+      "note": "Forward direction: positive goldbachCount n implies IsGoldbachDecomp n.",
+      "prop_signature": "∀ n : ℕ, 0 < T1Goldbach.goldbachCount n → T1Goldbach.IsGoldbachDecomp n",
+      "signature_sha256": "7839ad400c729bd0be6da194d009057a4c3214d380542116c39f1c1a6050bfc5",
+      "source_file": "T1Goldbach/Subproblems.lean",
+      "target_prop": "T1Goldbach.M1_GoldbachCountPosIffProp"
+    },
+    {
+      "approved_by": "Osgood001",
+      "decl": "T1Goldbach.Subproblems.M1_DecompImpliesCountPosProp",
+      "id": "M1.2",
+      "milestone": "M1",
+      "note": "Reverse direction: IsGoldbachDecomp n implies positive goldbachCount n.",
+      "prop_signature": "∀ n : ℕ, T1Goldbach.IsGoldbachDecomp n → 0 < T1Goldbach.goldbachCount n",
+      "signature_sha256": "31e38b47b38cfb00923731ea14d58e711fe7492ea4f2829ce41e47e2582ba307",
+      "source_file": "T1Goldbach/Subproblems.lean",
+      "target_prop": "T1Goldbach.M1_GoldbachCountPosIffProp"
+    },
+    {
+      "approved_by": "Osgood001",
+      "decl": "T1Goldbach.Subproblems.M3_BoundedGoldbach_4_500Prop",
+      "id": "M3.1",
+      "milestone": "M3",
+      "note": "Lower bounded verification interval [4, 500].",
+      "prop_signature": "∀ n : ℕ, 2 ∣ n → 4 ≤ n → n ≤ 500 → T1Goldbach.IsGoldbachDecomp n",
+      "signature_sha256": "8f1e7eaaaf0e71c27e85c42faa9097398581acebd7244d492af6a6dcc2124c7c",
+      "source_file": "T1Goldbach/Subproblems.lean",
+      "target_prop": "T1Goldbach.M3_BoundedGoldbach1000Prop"
+    },
+    {
+      "approved_by": "Osgood001",
+      "decl": "T1Goldbach.Subproblems.M3_BoundedGoldbach_502_1000Prop",
+      "id": "M3.2",
+      "milestone": "M3",
+      "note": "Upper bounded verification interval [502, 1000].",
+      "prop_signature": "∀ n : ℕ, 2 ∣ n → 502 ≤ n → n ≤ 1000 → T1Goldbach.IsGoldbachDecomp n",
+      "signature_sha256": "335f5488f0472680647bad57f55c049763d79f0f0a9b2a516e81760ea4fc620c",
+      "source_file": "T1Goldbach/Subproblems.lean",
+      "target_prop": "T1Goldbach.M3_BoundedGoldbach1000Prop"
+    },
+    {
+      "approved_by": "Osgood001",
+      "decl": "T1Goldbach.M3_BoundedGoldbach1000Prop",
+      "id": "M5.up.M3",
+      "milestone": "M5",
+      "note": "Authorized upstream frozen Spec milestone M3 for M5 main theorem assembly.",
+      "prop_signature": "∀ n : ℕ, 2 ∣ n → 4 ≤ n → n ≤ 1000 → T1Goldbach.IsGoldbachDecomp n",
+      "signature_sha256": "2257601c3971e17dffd1e9a1dab405955584177cd030eba3f146c298b9ee9217",
+      "source_file": "T1Goldbach/Spec.lean",
+      "target_prop": "T1Goldbach.MainTheoremStatement"
+    },
+    {
+      "approved_by": "Osgood001",
+      "decl": "T1Goldbach.Subproblems.M5_GoldbachAbove1000Prop",
+      "id": "M5.1",
+      "milestone": "M5",
+      "note": "Unbounded tail n > 1000 for binary Goldbach conjecture.",
+      "prop_signature": "∀ n : ℕ, 2 ∣ n → 1000 < n → T1Goldbach.IsGoldbachDecomp n",
+      "signature_sha256": "8bd76911d09f72d1f20f4c87a1bcc0a1f7c58cde965ac4ed5833d3f8602f279b",
+      "source_file": "T1Goldbach/Subproblems.lean",
+      "target_prop": "T1Goldbach.MainTheoremStatement"
+    }
+  ],
+  "subproblems_file": "T1Goldbach/Subproblems.lean"
+}

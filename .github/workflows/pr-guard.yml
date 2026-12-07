@@ -27,6 +27,7 @@ jobs:
 
           protected_exact = {
               "T1Goldbach/Spec.lean",
+              "T1Goldbach/Subproblems.lean",
               "T1Goldbach/Suggested.lean",
               "T1Goldbach.lean",
               "lakefile.toml",

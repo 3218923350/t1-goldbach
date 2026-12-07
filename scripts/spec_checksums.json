@@ -1,17 +1,20 @@
 {
   "files": {
-    ".github/CODEOWNERS": "2f74cb1838d4582a58eb36bc662d9a5ee857b0e232be7997e14faaf664727582",
+    ".github/CODEOWNERS": "cdef60ef434fa9f3906dd1e5f3c4fea28b3362a0c8f520f357d08cc884fba21e",
     ".github/PULL_REQUEST_TEMPLATE.md": "96c54aa14e1705d68fb9cb88242c25bf1883b2240a42770cbe0571b148758454",
-    ".github/workflows/ci.yml": "496a69563cf02b1190c7a5071b2af0815a83d079bb0cddc32f854135a371d7dc",
-    ".github/workflows/pr-guard.yml": "6d1f6e13a6bbb6812c7c7571d325d8cfe986922c707d28721f1fed764f93d838",
-    "T1Goldbach.lean": "22f7d4d39193a684397f46a6e3b07b75e62ff2d9638b956900370e8553c8d25f",
+    ".github/workflows/ci.yml": "b6aebac8741487eea54f95aa3ea76a2c8b6ba6dd2bea8d05065d784491f8e2c9",
+    ".github/workflows/pr-guard.yml": "6887a6a5133826cdefe5fde82efdb7348d3d9cb54faca5e946a6d84cc37754ae",
+    "T1Goldbach.lean": "f34e9f60f633e2a9561a1b6d4a8ecddf3cf4151200f31c2d71457544c1abe146",
     "T1Goldbach/Spec.lean": "1e90e92cab2df424989ce4f611acc9a1431ef5aebf1e13a5415605afbf23d7bb",
+    "T1Goldbach/Subproblems.lean": "f4f6e1e030a7f7aa50243b9f8783f84514615bded79b0731c4dd835ea49c721f",
     "T1Goldbach/Suggested.lean": "644def5e67ac625131afb2e1d438baf2763434eec6448291685d288d9d069846",
     "lake-manifest.json": "28878032d6d6767ca3e0df4e2450900fa04726a98c4475f497a75602cd57bb59",
     "lakefile.toml": "441d9626acc8b251dddd3245165e68092110d9eab5bbe1efb52702272812d635",
     "lean-toolchain": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
-    "scripts/verify_pr.py": "5a2ba6d1255b4154e71b50c0c3f25752a197355c590e93b3ef370e34650038a4"
+    "scripts/subproblems.json": "1ad2a142a39e144c1acdc39bfbc895039626fad35b46a2d67b686119c891c1a6",
+    "scripts/verify_pr.py": "a1d853c6db2f672e0756c8d93de6abfbef8b36615f128ddea7facae4bcc68fda"
   },
-  "roadmap_bindings_sha256": "5d69266dbc7688df0ea5579c66ee3038341775817576340bc3ea572fdabec56d",
-  "schema_version": 2
+  "roadmap_bindings_sha256": "1ba041730cda82876b75aa1cfe456ed29a6680e2fb926a43d62df686ad346f57",
+  "schema_version": 3,
+  "subproblems_registry_sha256": "41bb4edf661aad1e1d1b0b60b371b0246b22511ce54fefbf512e379503ae16c3"
 }
