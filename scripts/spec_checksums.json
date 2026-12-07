@@ -1,4 +1,17 @@
 {
-  "T1Goldbach/Spec.lean": "1e90e92cab2df424989ce4f611acc9a1431ef5aebf1e13a5415605afbf23d7bb",
-  "T1Goldbach/Suggested.lean": "644def5e67ac625131afb2e1d438baf2763434eec6448291685d288d9d069846"
+  "files": {
+    ".github/CODEOWNERS": "2f74cb1838d4582a58eb36bc662d9a5ee857b0e232be7997e14faaf664727582",
+    ".github/PULL_REQUEST_TEMPLATE.md": "7bc76a749feb9ae028a9c5d483cfb23e798e86dd5a653be8dd6b56c4b9ceb27e",
+    ".github/workflows/ci.yml": "496a69563cf02b1190c7a5071b2af0815a83d079bb0cddc32f854135a371d7dc",
+    ".github/workflows/pr-guard.yml": "6d1f6e13a6bbb6812c7c7571d325d8cfe986922c707d28721f1fed764f93d838",
+    "T1Goldbach.lean": "22f7d4d39193a684397f46a6e3b07b75e62ff2d9638b956900370e8553c8d25f",
+    "T1Goldbach/Spec.lean": "1e90e92cab2df424989ce4f611acc9a1431ef5aebf1e13a5415605afbf23d7bb",
+    "T1Goldbach/Suggested.lean": "644def5e67ac625131afb2e1d438baf2763434eec6448291685d288d9d069846",
+    "lake-manifest.json": "62d6dee7ce5facde3e4106689635f82e5fd6b4d68d1f0d11de34e957ef943a82",
+    "lakefile.toml": "db73dae17645be4ba5fa3e63aad916dc8f02a8b1b7e97884a7be9951c17d0d8f",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "scripts/verify_pr.py": "8816a896ac07ac980f896002cc0c0c17a82f67206492a1cb556657cc0092b132"
+  },
+  "roadmap_bindings_sha256": "e2dc91bc7c1b658bf23bde3746db0349dff1dfdfda0ade9fedf66b9027798579",
+  "schema_version": 2
 }

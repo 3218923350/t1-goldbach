@@ -1,0 +1,11 @@
+# Frozen specification, root module, build config, and verification infrastructure.
+# Maintainer approval required for any change to these paths.
+/T1Goldbach/Spec.lean       @Osgood001
+/T1Goldbach/Suggested.lean  @Osgood001
+/T1Goldbach.lean            @Osgood001
+/scripts/                     @Osgood001
+/.github/                     @Osgood001
+/lakefile.toml                @Osgood001
+/lean-toolchain               @Osgood001
+/lake-manifest.json           @Osgood001
+/roadmap.json                 @Osgood001
