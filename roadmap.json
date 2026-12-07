@@ -1,0 +1,89 @@
+{
+  "repo": "Deepmodeling-math/t1-goldbach",
+  "problem": "Goldbach Conjecture & Chen's Theorem (1 + 2) Modular Lemma Tree",
+  "tier": "T1-analytic-number-theory",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "spec_files": [
+    "T1Goldbach/Spec.lean",
+    "T1Goldbach/Suggested.lean"
+  ],
+  "milestones": [
+    {
+      "id": "M0",
+      "title": "Warmup Calibration (4, 6, Chen & Ternary Shift)",
+      "file": "T1Goldbach/Proofs/Warmup.lean",
+      "depends_on": [],
+      "declarations": [
+        "T1Goldbach.Proofs.goldbach_four",
+        "T1Goldbach.Proofs.goldbach_six",
+        "T1Goldbach.Proofs.goldbach_implies_chen",
+        "T1Goldbach.Proofs.goldbach_shift_ternary"
+      ],
+      "status": "DONE",
+      "owner": "Osgood001"
+    },
+    {
+      "id": "M1",
+      "title": "Goldbach Counting Equivalence (0 < goldbachCount n ↔ IsGoldbachDecomp n)",
+      "file": "T1Goldbach/Proofs/M1_Counting.lean",
+      "depends_on": [],
+      "declarations": [
+        "T1Goldbach.Proofs.m1_goldbach_count_pos_iff"
+      ],
+      "status": "OPEN",
+      "owner": null
+    },
+    {
+      "id": "M2",
+      "title": "Binary ⇒ Ternary Goldbach Reduction",
+      "file": "T1Goldbach/Proofs/M2_BinaryToTernary.lean",
+      "depends_on": [
+        "M0"
+      ],
+      "declarations": [
+        "T1Goldbach.Proofs.m2_binary_implies_ternary"
+      ],
+      "status": "OPEN",
+      "owner": null
+    },
+    {
+      "id": "M3",
+      "title": "Bounded Goldbach Verification (4 ≤ n ≤ 1000)",
+      "file": "T1Goldbach/Proofs/M3_Bounded1000.lean",
+      "depends_on": [
+        "M0"
+      ],
+      "declarations": [
+        "T1Goldbach.Proofs.m3_bounded_goldbach_1000"
+      ],
+      "status": "OPEN",
+      "owner": null
+    },
+    {
+      "id": "M4",
+      "title": "Chen's Theorem (陈景润定理: 2n = p + P₂, Linear Sieve)",
+      "file": "T1Goldbach/Proofs/M4_ChenTheorem.lean",
+      "depends_on": [
+        "M1"
+      ],
+      "declarations": [
+        "T1Goldbach.Proofs.m4_chen_theorem"
+      ],
+      "status": "OPEN",
+      "owner": null
+    },
+    {
+      "id": "M5",
+      "title": "Strong Goldbach Conjecture (Main Theorem)",
+      "file": "T1Goldbach/Proofs/M5_MainTheorem.lean",
+      "depends_on": [
+        "M4"
+      ],
+      "declarations": [
+        "T1Goldbach.Proofs.m5_strong_goldbach"
+      ],
+      "status": "OPEN",
+      "owner": null
+    }
+  ]
+}
