@@ -1,7 +1,7 @@
 # Deepmodeling-math/t1-goldbach (T1 — Analytic Number Theory)
 
 > **Formal Math Collaboration Arena · Track T1**
-> Modular Lean 4 (`v4.36.0` + Mathlib `v4.36.0`) repository for the **Goldbach Conjecture & Chen's Theorem (陈景润定理 1+2)**.
+> Modular Lean 4 (`v4.34.1` + Mathlib `v4.34.1`) repository for the **Goldbach Conjecture & Chen's Theorem (陈景润定理 1+2)**.
 > Live Arena Leaderboard: **https://math.verifytask.cn**
 
 ## Architecture & Rules
